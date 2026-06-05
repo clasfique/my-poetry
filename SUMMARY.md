@@ -4,6 +4,7 @@
 
 ## POETRY IN ENGLISH
 
+* [Halfwaken](poetry-in-english/halfwaken.md)
 * [Persecution](poetry-in-english/persecution.md)
 * [Prometheus](poetry-in-english/prometheus.md)
 * [Chronology](poetry-in-english/chronology.md)
