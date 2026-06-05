@@ -4,7 +4,7 @@
 
 ## POETRY IN ENGLISH
 
-* [Copy of Prometheus](poetry-in-english/copy-of-prometheus.md)
+* [Persecution](poetry-in-english/persecution.md)
 * [Prometheus](poetry-in-english/prometheus.md)
 * [Chronology](poetry-in-english/chronology.md)
 * [Manipulative shanenigans](poetry-in-english/manipulative-shanenigans.md)
